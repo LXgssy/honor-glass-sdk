@@ -1,0 +1,8 @@
+-keep class com.themekit.honorglass.** { *; }
+-keep class com.themekit.honorglasstest.** { *; }
+-keep class androidx.core.graphics.d0 { *; }
+-keep class androidx.core.graphics.f0 { *; }
+-keep class androidx.core.graphics.g { *; }
+-keep class androidx.core.graphics.i { *; }
+-keep class androidx.core.graphics.q { *; }
+-keep class androidx.core.graphics.s { *; }
